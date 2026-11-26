@@ -1,0 +1,29 @@
+{
+  "Mod name": "",
+  "Mod display name": "",
+  "Mod GUID": "",
+  "Mod version": "",
+  // Thunderstore name, e.g. My_First_Mod. No spaces.
+  "Mod package name": "",
+  "Mod description": "",
+  // Optional website or GitHub link.
+  "Mod website": "",
+
+  // Mods players need installed. Keep BepInExPack.
+  // Copy each mod's Dependency string from Thunderstore.
+  "Package dependencies": ["denikson-BepInExPack_Valheim-5.4.2351"],
+
+  // Automatically referenced: assembly_valheim.dll, UnityEngine.dll, UnityEngine.CoreModule.dll,
+  // BepInEx.dll, 0Harmony.dll and Jotunn.dll (if installed).
+  // Add full DLL filenames (including .dll) in quotes, separated by commas.
+  // Example: ["UnityEngine.UI.dll"]
+  "DLL references": [],
+
+  // Steam > Valheim > Manage > Browse local files. Copy the game folder.
+  // Use forward slashes in paths.
+  "Valheim Path": "",
+
+  // Gale > File > Open profile folder (or game folder for manual BepInEx).
+  // Finds dependencies and deploys test builds. Blank = build only.
+  "Mod profile path": ""
+}
