@@ -98,13 +98,11 @@ Use your own paths with forward slashes (`/`). The build finds the required DLLs
 
 Save the configuration and double-click `build.cmd`.
 
-**Debug** builds are for testing. **Release** builds are for publishing.
+The console stays open after the build. Correct any listed setup errors and run `build.cmd` again.
 
-The console stays open after the build. Correct any listed setup errors and run `build.cmd` again. The full output is saved in `.build/Build.log`.
+Launch modded Valheim.
 
-Without automatic deployment, import the installable ZIP from `Releases/` into your mod manager or copy its `plugins/` contents into `BepInEx/plugins/`.
-
-Launch modded Valheim. Open `LogOutput.log` inside your BepInEx folder and search for `DEBUG BUILD` (or your mod display name for a Release build). The starter mod adds no gameplay features.
+Open `LogOutput.log` inside your BepInEx folder and search for `DEBUG BUILD` (or your mod display name for a Release build).
 
 ---
 
@@ -121,10 +119,7 @@ Before publishing:
 
 1. Replace `icon.png` with a 256 x 256 PNG that's prettier than mine.
 2. Replace this README with one describing your mod.
-3. Check the version and package details, then run `build.cmd` again.
-4. Upload the installable ZIP.
-
-The source ZIP excludes private configuration, DLLs and build output. Check its contents before sharing. Neither ZIP is uploaded automatically. Hexium compatibility has not been verified.
+3. Check the version and package details and don't forget to run 'build.cmd' again.
 
 ---
 
@@ -135,8 +130,7 @@ The source ZIP excludes private configuration, DLLs and build output. Check its 
 
 Open `src/Plugin.cs`. 
 
-
-Try adding `Logger.LogInfo("Hello from my mod!");` inside the `Awake()` method, which runs when BepInEx loads your plugin.
+Add `Logger.LogInfo("Hello from my mod!");` inside the `Awake()` method, which runs when BepInEx loads your plugin.
 
 Build again, start the game, and look for the message in `BepInEx/LogOutput.log`.
 
